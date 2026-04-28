@@ -1,0 +1,116 @@
+Diseñar y desarrollar un sitio web elegante, moderno y funcional para “Galletas Harvey”, una marca especializada en galletas artesanales premium. El sitio debe transmitir calidez, antojo y calidad gourmet, facilitando pedidos en línea.
+
+🎨 Diseño visual
+Estilo elegante pero acogedor (menos formal que restaurante, más “antojable”)
+Paleta sugerida:
+Negro suave (#1C1C1C)
+Dorado cálido (#D4AF37)
+Blanco crema (#FFFEF7)
+Marrón chocolate (#5A3A2E)
+Tipografía:
+Títulos: serif elegante (tipo Playfair Display)
+Texto: sans-serif limpia
+Imágenes de galletas artesanales (chocolate derretido, textura crujiente)
+Animaciones suaves (fade-in, zoom ligero)
+Espaciado amplio y diseño limpio
+🧭 Estructura del sitio
+1. Hero Section
+Imagen fullscreen de galletas recién horneadas
+Overlay oscuro sutil (30–40%)
+Headline: “El placer en cada mordida”
+Subheadline: “Galletas artesanales hechas con amor”
+Botones:
+CTA principal: “Haz tu pedido”
+CTA secundario: “Ver sabores”
+Indicador de scroll animado
+2. Sobre Nosotros
+Historia breve de la marca (artesanal, ingredientes de calidad)
+Filosofía: simpleza + sabor premium
+Foto del creador o del proceso de horneado
+Valores:
+Ingredientes naturales
+Hecho a mano
+Frescura garantizada
+3. Menú (Catálogo de Galletas)
+Diseño limpio tipo catálogo
+Solo dos productos principales:
+🍫 Galleta de chocolate amargo
+🎉 Galleta con confeti comestible
+Cada producto incluye:
+Imagen atractiva
+Nombre
+Descripción breve
+Precio
+Opciones:
+Cantidad (selector)
+Botón: “Agregar al pedido”
+4. Destacados
+Sección tipo “Favoritas”
+Fotos grandes de galletas
+Frases cortas tipo:
+“La favorita de nuestros clientes”
+“Perfecta para cualquier ocasión”
+5. Galería
+Grid tipo masonry o limpio
+Fotos de:
+Galletas
+Proceso de horneado
+Ingredientes
+Lightbox al hacer clic
+Hover: zoom ligero
+6. Sistema de Pedidos (ANTES reservaciones)
+Formulario en tarjeta destacada:
+Nombre completo
+Teléfono
+Email
+Selección de producto:
+Chocolate amargo
+Confeti
+Cantidad
+Fecha de entrega
+Comentarios (opcional)
+Botón: “Confirmar pedido”
+Mensaje de confirmación animado
+Botón alternativo: “Pedir por WhatsApp”
+7. Testimoniales
+Carousel automático
+Opiniones de clientes:
+“Las mejores galletas que he probado”
+“Perfectas para regalar”
+Nombre + estrellas + avatar
+8. Contacto
+Información simple:
+Teléfono (click to call)
+Email
+Ubicación general (opcional)
+Redes sociales:
+Instagram (clave para food content)
+WhatsApp
+9. Footer
+Fondo oscuro
+Contenido:
+Logo + descripción
+Links rápidos
+Newsletter: “Recibe promociones y nuevos sabores”
+Redes sociales en dorado
+Copyright
+⚙️ Funcionalidad técnica
+100% responsive
+Mobile-first
+Navbar sticky
+Smooth scroll
+Lazy loading en imágenes
+Animaciones suaves
+Validación de formulario
+Botones con hover atractivo
+📱 Mobile
+Menú hamburguesa
+Botones grandes
+Pedido fácil en pocos pasos
+Botón fijo de WhatsApp
+Diseño vertical simple
+🧠 Tono del sitio
+Elegante pero cercano
+Gourmet pero accesible
+Visualmente “antojable”
+Enfocado en conversión (hacer pedidos rápido)

@@ -1,0 +1,79 @@
+uploads = []
+
+[[generated]]
+id = "7Di8i8XYBCNu6XwfQjHGk"
+uri = "file://artifacts/galletas-harvey/public/images/hero.png"
+type = "image"
+title = "Hero cookies on dark wood"
+
+[[generated]]
+id = "qfhDFlOszNnP7ERqhi806"
+uri = "file://artifacts/galletas-harvey/public/images/about.png"
+type = "image"
+title = "Hands kneading cookie dough"
+
+[[generated]]
+id = "Gu4ROPdP00Aevg32JnMYW"
+uri = "file://artifacts/galletas-harvey/public/images/product-choco.png"
+type = "image"
+title = "Chocolate cookie close-up"
+
+[[generated]]
+id = "M7OBzxae3uj4z3SlkBdaf"
+uri = "file://artifacts/galletas-harvey/public/images/product-confeti.png"
+type = "image"
+title = "Confetti sugar cookie close-up"
+
+[[generated]]
+id = "4cF1Ln11wCeHykHqvAE1e"
+uri = "file://artifacts/galletas-harvey/public/images/featured-1.png"
+type = "image"
+title = "Cookies tied with twine"
+
+[[generated]]
+id = "eFjDhGDrp2SLSsYYLX72d"
+uri = "file://artifacts/galletas-harvey/public/images/featured-2.png"
+type = "image"
+title = "Cookies on celebration platter"
+
+[[generated]]
+id = "v5COMw6SSVlsoPLm3eeN1"
+uri = "file://artifacts/galletas-harvey/public/images/gallery-1.png"
+type = "image"
+title = "Cookie with chocolate drip"
+
+[[generated]]
+id = "IFnyYvAsBXEOC2R_Jgh8n"
+uri = "file://artifacts/galletas-harvey/public/images/gallery-2.png"
+type = "image"
+title = "Baker hands placing cookies"
+
+[[generated]]
+id = "VJfzgXxBBOwKkZDtxsRpa"
+uri = "file://artifacts/galletas-harvey/public/images/gallery-3.png"
+type = "image"
+title = "Ingredients flat-lay"
+
+[[generated]]
+id = "chKrmH-BPZXs5rr-SwIgZ"
+uri = "file://artifacts/galletas-harvey/public/images/gallery-4.png"
+type = "image"
+title = "Broken cookie texture"
+
+[[outputs]]
+id = "8-cBEGgaLUC8IrlP2yp6T"
+uri = "file://artifacts/galletas-harvey/public/images/avatar_1.jpg"
+type = "image"
+title = "Portrait of a happy customer, professional, authentic, casual"
+
+[[outputs]]
+id = "xLATEYIKhrCP9pkzuCRZ5"
+uri = "file://artifacts/galletas-harvey/public/images/avatar_2.jpg"
+type = "image"
+title = "Portrait of a happy customer, professional, authentic, casual"
+
+[[outputs]]
+id = "OzltTgabkgsIa1n0YxT3i"
+uri = "file://artifacts/galletas-harvey/public/images/avatar_3.jpg"
+type = "image"
+title = "Portrait of a happy customer, professional, authentic, casual"
