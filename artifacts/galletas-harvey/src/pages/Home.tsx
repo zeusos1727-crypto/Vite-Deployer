@@ -6,7 +6,6 @@ import Menu from "@/components/sections/Menu";
 import Featured from "@/components/sections/Featured";
 import Gallery from "@/components/sections/Gallery";
 import OrderForm from "@/components/sections/OrderForm";
-import Testimonials from "@/components/sections/Testimonials";
 import Contact from "@/components/sections/Contact";
 import Footer from "@/components/sections/Footer";
 
@@ -40,7 +39,6 @@ export default function Home() {
         <Featured />
         <Gallery />
         <OrderForm />
-        <Testimonials />
         <Contact />
       </main>
       <Footer />
