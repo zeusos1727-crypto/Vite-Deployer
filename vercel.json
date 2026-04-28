@@ -1,6 +1,6 @@
 {
   "framework": "vite",
-  "outputDirectory": "dist/public",
+  "outputDirectory": "artifacts/galletas-harvey/dist/public",
   "rewrites": [
     {
       "source": "/(.*)",
